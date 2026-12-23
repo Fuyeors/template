@@ -1,0 +1,9 @@
+// .vscode/extensions.json
+{
+  "recommendations": [
+    // Prettier: format JSON, TS, JS
+    "esbenp.prettier-vscode",
+    // Rust: language server & analyzer
+    "rust-lang.rust-analyzer"
+  ]
+}

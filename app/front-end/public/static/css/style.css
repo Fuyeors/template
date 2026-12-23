@@ -1,0 +1,48 @@
+/* 亮色模式 */
+:root {
+  --width-body: 1360px;
+  --width-main: 700px;
+  --width-left-sidebar: 320px;
+  --width-right-sidebar: 340px;
+}
+
+:root[data-theme='dark'],
+:root[data-theme='black'] {
+}
+
+@media (width >= 1000px) {
+  main {
+    border-radius: var(--radius-lg);
+    margin: 20px 0;
+    overflow: clip;
+  }
+
+  .header {
+    border: none;
+  }
+}
+
+@media (width <= 768px) {
+  main {
+    top: var(--height-header);
+    min-height: calc(100vh - var(--height-header));
+  }
+}
+
+.left-sidebar {
+  .nav p {
+    font-size: 1.25rem;
+  }
+
+  .nav img {
+    width: 1.75rem;
+  }
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  object-fit: cover;
+}

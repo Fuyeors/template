@@ -1,0 +1,4 @@
+# /pnpm-workspace.yaml
+packages:
+  - 'app/front-end'
+  - 'package/*'

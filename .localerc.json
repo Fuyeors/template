@@ -1,0 +1,10 @@
+{
+  "basic": {
+    "source": "app/front-end/node_modules/@fuyeor/vue-locale/common.json",
+    "outDir": "app/front-end/public/static/locale"
+  },
+  "main": {
+    "source": "app/front-end/src/@app/locale.json",
+    "outDir": "app/front-end/public/static/locale"
+  }
+}
