@@ -12,7 +12,7 @@ git clone https://github.com/Fuyeors/template.git
 
 ### 2. Replace placeholders
 
-Search for `{appName}` in all `.json`, `.ts`, and `.vue` files (`*.json,*.ts,*.vue`), and replace it with the actual app name.
+Search for `{appName}` in all `.json`, `.js`, `.ts`, and `.vue` files (`*.json,*.js,*.ts,*.vue`), and replace it with the actual app name.
 
 ### 3. Install dependencies
 

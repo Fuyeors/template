@@ -6,12 +6,10 @@
 <script setup lang="ts">
 import { onMounted } from 'vue';
 import { useRoute, useRouter } from '@fuyeor/vue-router';
-import { useLocale } from '@fuyeor/locale';
+import { t } from '@fuyeor/vue-locale';
 import { StateDisplay } from '@fuyeor/interactify';
 import { authCallback } from './api';
 import { useAuthState } from '@/auth/state';
-
-const { t } = useLocale();
 
 const route = useRoute();
 const router = useRouter();

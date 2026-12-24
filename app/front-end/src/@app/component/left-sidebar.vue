@@ -48,7 +48,7 @@
 </template>
 
 <script setup lang="ts">
-import { useLocale } from '@fuyeor/locale';
+import { t } from '@fuyeor/vue-locale';
 import { getIconUrl, getAvatarUrl } from '@fuyeor/commons';
 import {
   LeftSidebar,
@@ -59,7 +59,6 @@ import {
 import { useLayoutState } from '@app/state/layout';
 import { useAuth } from '@/auth/composable/useAuth';
 
-const { t } = useLocale();
 const { isMobile } = useMobileDetection();
 const { isAuthenticated, currentUser } = useAuth();
 
